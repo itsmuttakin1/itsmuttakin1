@@ -8,9 +8,9 @@ Bangladeshi developer, also known online as **Mr Ghost**.
 I build modern websites, Telegram bots, automation tools and web utility platforms.
 
 <a href="https://t.me/mrghost_121"><img src="https://img.shields.io/badge/Telegram-Mr%20Ghost-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://www.facebook.com/MuttakinRahman21"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://www.facebook.com/profile.php?id=61596715507659"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 <a href="https://about.me/itsmuttakin"><img src="https://img.shields.io/badge/About.me-Profile-111111?style=for-the-badge&logo=about.me&logoColor=white" alt="About.me" /></a>
-<a href="https://itsmuttakin.ct.ws/"><img src="https://img.shields.io/badge/Website-Visit-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://itsmuttakinofficial.pages.dev/"><img src="https://img.shields.io/badge/Website-Visit-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 
 </div>
 
